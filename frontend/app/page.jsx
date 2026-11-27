@@ -8,7 +8,7 @@ const profile = {
   title: 'Full-Stack Web Developer',
   age: 20,
   location: "Sana'a, Yemen",
-  github: 'https://github.com/al-waleedcode',
+  github: 'https://github.com/alwaleedcode',
   skills: [
     {
       category: 'Frontend',
@@ -42,7 +42,7 @@ const profile = {
       title: 'Dynamic Task Management System',
       description:
         'A full-stack task manager with a Node.js/Express backend and vanilla JS frontend. Features: add, edit, delete, and filter tasks — with data saved to a real database.',
-      github: 'https://github.com/al-waleedcode/Task-Management-System',
+      github: 'https://github.com/alwaleedcode/Task-Management-System',
       liveDemo: null,
       image: '/task-manager.webp',
       stack: ['JavaScript', 'Node.js', 'Express', 'CSS'],
@@ -52,7 +52,7 @@ const profile = {
       title: 'Minimalist Personal Portfolio',
       description:
         'Built with Next.js & Tailwind CSS — achieved 100/100 Lighthouse Score using Static Site Generation.',
-      github: 'https://github.com/al-waleedcode/my-portfolio',
+      github: 'https://github.com/alwaleedcode/my-portfolio',
       liveDemo: 'https://my-portfolio-ten-xi-14.vercel.app',
       image: '/portfolio.webp',
       stack: ['Next.js', 'Tailwind CSS', 'React'],
@@ -62,7 +62,7 @@ const profile = {
       title: 'Modern Landing Page',
       description:
         'A high-conversion landing page for small businesses. Mobile-first responsive design with clean, maintainable code architecture.',
-      github: 'https://github.com/al-waleedcode/Landing-Page',
+      github: 'https://github.com/alwaleedcode/Landing-Page',
       liveDemo: null,
       image: '/landing-page.webp',
       stack: ['HTML5', 'CSS3', 'JavaScript ES6+'],
@@ -322,7 +322,7 @@ export default function Page() {
                   {[
                     { href: 'https://wa.me/967779484515', label: 'WhatsApp', sub: 'wa.me/967779484515', iconColor: 'text-emerald-400',
                       icon: <svg className="h-5 w-5 flex-shrink-0 text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16.54 7.46a5 5 0 0 0-7.08 0l-.96.96a5 5 0 0 0 0 7.07l.9.9-1.5 4.95 4.95-1.5.9.9a5 5 0 0 0 7.07 0l.96-.96a5 5 0 0 0 0-7.07l-1.5-1.5" /><path d="M15.07 8.93a3 3 0 0 1 0 4.24l-.66.66a1 1 0 0 1-1.41 0l-1.5-1.5a1 1 0 0 1 0-1.41l.66-.66a3 3 0 0 1 4.24 0z" /></svg> },
-                    { href: 'https://github.com/al-waleedcode', label: 'GitHub', sub: 'github.com/al-waleedcode',
+                    { href: 'https://github.com/alwaleedcode', label: 'GitHub', sub: 'github.com/alwaleedcode',
                       icon: <svg className="h-5 w-5 flex-shrink-0 text-slate-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0.5C5.73 0.5.5 5.76.5 12.04c0 5.12 3.29 9.46 7.86 10.99.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.53-1.35-1.29-1.71-1.29-1.71-1.05-.71.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.03 1.75 2.72 1.25 3.38.95.1-.75.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.12-3.06 0 0 .98-.31 3.2 1.18.93-.26 1.93-.39 2.92-.39.99 0 1.99.13 2.92.39 2.23-1.49 3.2-1.18 3.2-1.18.65 1.59.24 2.77.12 3.06.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.27 5.69.41.35.78 1.03.78 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.68.8.56 4.57-1.53 7.86-5.87 7.86-10.99C23.5 5.76 18.27.5 12 .5Z" /></svg> },
                     { href: 'https://linkedin.com/in/alwaleed-zaih', label: 'LinkedIn', sub: 'linkedin.com/in/alwaleed-zaih',
                       icon: <svg className="h-5 w-5 flex-shrink-0 text-blue-400" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5Zm.02 7.499H2V21h3V10.999Zm6.5 0h-2.99V21h2.99v-5.86c0-1.5.56-2.52 1.96-2.52 1.37 0 1.39 1.33 1.39 2.58V21h3v-6.4c0-3.44-1.85-5.03-4.32-5.03-1.98 0-2.85 1.09-3.34 1.86h.03V10.999Z" /></svg> },
