@@ -58,8 +58,7 @@ const profile = {
       description:
         'Built with Next.js & Tailwind CSS — achieved 100/100 Lighthouse Score using Static Site Generation.',
       github: 'https://github.com/alwaleedcode/my_portfolio',
-      liveDemo: 'https://my-portfolio-ten-xi-14.vercel.app',
-      image: '/portfolio.webp',
+      liveDemo: 'https://my-portfolio-tj3i.vercel.app',      image: '/portfolio.webp',
       stack: ['Next.js', 'Tailwind CSS', 'React'],
     },
 
